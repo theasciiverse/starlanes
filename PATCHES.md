@@ -89,3 +89,9 @@ past $2 billion overflows, as the man page warns.
 - `.github/workflows/release.yml`: static Linux in Alpine (x86_64,
   aarch64), macOS (x86_64, arm64) and Windows x86_64 (MinGW, PDCurses),
   plus SHA256SUMS, on a tag.
+- Windows ARM64 (aarch64-pc-windows-gnu) since 1.4.0+20260305-av.3: cross-built on Linux
+  with llvm-mingw 20261202 (pinned), beside the x64 MinGW-w64 build; no
+  code change.
+- macOS archives in 1.4.0+20260305-av.3 are carried over unchanged from 1.4.0+20260305-av.2 (Mac
+  runners oversubscribed; no Mac-side change). The workflow's macos-carry
+  job downloads them; the real macos job is kept, switched off.
